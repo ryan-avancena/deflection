@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://babdn77gj834b"]
+
+[ext_resource type="PackedScene" uid="uid://c5uiirskdti4x" path="res://scenes/player.tscn" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=571603816]
+
+[node name="Player" parent="." unique_id=2115392428 instance=ExtResource("1_o5qli")]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1864257503]
+offset_left = 161.0
+offset_top = -15.0
+offset_right = 201.0
+offset_bottom = 25.0
+color = Color(0.17953336, 0.05917932, 0.012129936, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=668236860]
+zoom = Vector2(2, 2)
